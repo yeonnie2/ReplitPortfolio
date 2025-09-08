@@ -72,8 +72,8 @@ export default function PortfolioSection() {
 
       // Portfolio hover effects
       const items = document.querySelectorAll('.portfolio-item');
-      items.forEach(item => {
-        item.addEventListener('mouseenter', function() {
+      items.forEach((item: Element) => {
+        item.addEventListener('mouseenter', function(this: HTMLElement) {
           gsap.to(this, {
             duration: 0.3,
             y: -10,
@@ -82,7 +82,7 @@ export default function PortfolioSection() {
           });
         });
 
-        item.addEventListener('mouseleave', function() {
+        item.addEventListener('mouseleave', function(this: HTMLElement) {
           gsap.to(this, {
             duration: 0.3,
             y: 0,
